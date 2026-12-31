@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+
+# 学習成果物・データ（大きいので Git に入れない）
+/outputs/
+/runs/
+/logs/
+/checkpoints/
+/data/
+/notebooks/
+*.mp4
+*.pt
+*.ckpt
+
+# 公開しないもの（講座の配布資料・個人メモ・論文の PDF・Windows がダウンロード時に付けるメタデータ）
+*.txt
+memo
+docs/*.pdf
+*:Zone.Identifier
+/report/
+*.docx
+*.pptx
+night_*.sh
+*_IMPLEMENTATION.md
+PLAN_*.md
+PROGRESS.md
+CODE_READING.md
+CLAUDE.md
